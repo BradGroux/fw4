@@ -1,0 +1,13 @@
+{
+  "name": "fw4-exercise2-http-fuzzer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal Jazzer.js HTTP fuzzer for the FW4 workshop",
+  "main": "http-fuzzer.js",
+  "scripts": {
+    "fuzz:http": "jazzer ./http-fuzzer.js"
+  },
+  "dependencies": {
+    "@jazzer.js/core": "^2.1.0"
+  }
+}
